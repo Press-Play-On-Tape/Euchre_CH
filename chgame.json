@@ -1,0 +1,16 @@
+{
+  "id": "euchre",
+  "title": "EUCHRE",
+  "author": "Press Play On Tape",
+  "version": "1.0.0",
+  "description": "The trick-taking card game for four, in two teams of partners. Call trumps, take tricks and euchre the other team to reach 10 points first. Play against three computer players, or two of you on one console.",
+  "genre": "Card",
+  "cartImage": "docs/cart.png",
+  "buttons": [
+    {"control": "LEFT / RIGHT", "action": "Choose a card or a bid"},
+    {"control": "UP / DOWN", "action": "Choose a bid in the second round; on the title: music, effects, both or none"},
+    {"control": "A", "action": "Play the card / make the bid / continue"},
+    {"control": "B", "action": "Back to the title from the options and instructions"},
+    {"control": "START / SELECT", "action": "Pause: pick the music; hold to go back to the title (hold START 3 s: back to the game menu)"}
+  ]
+}
